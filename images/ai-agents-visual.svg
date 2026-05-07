@@ -1,0 +1,50 @@
+﻿<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="90" y1="80" x2="1100" y2="830" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0E1D45"/>
+      <stop offset="0.52" stop-color="#0F66FF"/>
+      <stop offset="1" stop-color="#11B7A2"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 460) rotate(90) scale(380 470)">
+      <stop offset="0" stop-color="white" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="900" rx="56" fill="url(#bg)"/>
+  <rect width="1200" height="900" rx="56" fill="url(#glow)"/>
+
+  <circle cx="600" cy="450" r="182" fill="#F8FBFF" fill-opacity="0.9"/>
+  <circle cx="600" cy="450" r="122" fill="#0F66FF" fill-opacity="0.2"/>
+
+  <rect x="520" y="390" width="160" height="120" rx="22" fill="#FFFFFF"/>
+  <circle cx="575" cy="440" r="20" fill="#0F66FF" fill-opacity="0.26"/>
+  <circle cx="625" cy="440" r="20" fill="#11B7A2" fill-opacity="0.26"/>
+  <rect x="558" y="474" width="84" height="12" rx="6" fill="#D8E5FF"/>
+
+  <rect x="180" y="220" width="220" height="164" rx="24" fill="white" fill-opacity="0.9"/>
+  <rect x="206" y="258" width="168" height="16" rx="8" fill="#D6E3FF"/>
+  <rect x="206" y="290" width="118" height="12" rx="6" fill="#E3ECFF"/>
+  <rect x="206" y="322" width="144" height="12" rx="6" fill="#E3ECFF"/>
+
+  <rect x="802" y="200" width="230" height="176" rx="24" fill="white" fill-opacity="0.9"/>
+  <rect x="830" y="242" width="172" height="18" rx="9" fill="#D6FFF6"/>
+  <rect x="830" y="278" width="126" height="12" rx="6" fill="#E2FFF9"/>
+  <rect x="830" y="306" width="152" height="12" rx="6" fill="#E2FFF9"/>
+
+  <rect x="230" y="580" width="230" height="160" rx="24" fill="white" fill-opacity="0.9"/>
+  <rect x="256" y="622" width="172" height="16" rx="8" fill="#FFE7D8"/>
+  <rect x="256" y="654" width="134" height="12" rx="6" fill="#FFF0E7"/>
+
+  <rect x="760" y="560" width="250" height="180" rx="24" fill="white" fill-opacity="0.92"/>
+  <text x="790" y="623" fill="#0F172A" font-size="54" font-family="Arial, sans-serif" font-weight="700">24/7</text>
+  <text x="790" y="660" fill="#44526D" font-size="24" font-family="Arial, sans-serif">atendimento ativo</text>
+
+  <path d="M400 302C470 340 510 370 600 390" stroke="#AECBFF" stroke-width="8" stroke-linecap="round"/>
+  <path d="M802 286C734 330 686 356 600 390" stroke="#ABF3E7" stroke-width="8" stroke-linecap="round"/>
+  <path d="M460 652C530 622 560 574 600 510" stroke="#FFD0B2" stroke-width="8" stroke-linecap="round"/>
+  <path d="M760 650C697 624 652 572 600 510" stroke="#A8CBFF" stroke-width="8" stroke-linecap="round"/>
+
+  <circle cx="600" cy="390" r="12" fill="#0F66FF"/>
+  <circle cx="600" cy="510" r="12" fill="#11B7A2"/>
+</svg>

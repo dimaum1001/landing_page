@@ -1,0 +1,42 @@
+﻿<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="50" x2="1080" y2="840" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF4EA"/>
+      <stop offset="0.5" stop-color="#EEF5FF"/>
+      <stop offset="1" stop-color="#EAFBF8"/>
+    </linearGradient>
+    <linearGradient id="chart" x1="250" y1="700" x2="950" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0F66FF"/>
+      <stop offset="1" stop-color="#FF8C3B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" rx="56" fill="url(#bg)"/>
+
+  <rect x="120" y="110" width="960" height="680" rx="44" fill="white" stroke="#DDE6F4" stroke-width="2"/>
+  <rect x="180" y="180" width="840" height="86" rx="20" fill="#F2F6FC"/>
+  <rect x="220" y="214" width="240" height="18" rx="9" fill="#CFDDFA"/>
+  <rect x="860" y="212" width="120" height="22" rx="11" fill="#D9FFF7"/>
+
+  <rect x="190" y="300" width="530" height="440" rx="26" fill="#FBFDFF" stroke="#E3EBF7"/>
+  <rect x="760" y="300" width="250" height="200" rx="22" fill="#F7FAFF" stroke="#E3EBF7"/>
+  <rect x="760" y="540" width="250" height="200" rx="22" fill="#F7FAFF" stroke="#E3EBF7"/>
+
+  <path d="M240 670C300 620 350 610 405 566C472 512 516 522 580 462C628 417 662 398 710 348" stroke="url(#chart)" stroke-width="16" stroke-linecap="round"/>
+
+  <circle cx="405" cy="566" r="16" fill="#0F66FF"/>
+  <circle cx="580" cy="462" r="16" fill="#11B7A2"/>
+  <circle cx="710" cy="348" r="16" fill="#FF8C3B"/>
+
+  <rect x="804" y="344" width="160" height="18" rx="9" fill="#D5E3FF"/>
+  <rect x="804" y="376" width="116" height="12" rx="6" fill="#E4EDFE"/>
+  <text x="804" y="444" fill="#0F172A" font-size="44" font-family="Arial, sans-serif" font-weight="700">+58%</text>
+  <text x="804" y="474" fill="#4B5B75" font-size="20" font-family="Arial, sans-serif">leads qualificados</text>
+
+  <rect x="804" y="584" width="160" height="18" rx="9" fill="#D7FFF7"/>
+  <rect x="804" y="616" width="132" height="12" rx="6" fill="#E3FFFA"/>
+  <text x="804" y="684" fill="#0F172A" font-size="44" font-family="Arial, sans-serif" font-weight="700">-31%</text>
+  <text x="804" y="714" fill="#4B5B75" font-size="20" font-family="Arial, sans-serif">tempo operacional</text>
+
+  <circle cx="980" cy="152" r="54" fill="#0F66FF" fill-opacity="0.16"/>
+  <circle cx="108" cy="768" r="68" fill="#FF8C3B" fill-opacity="0.14"/>
+</svg>
