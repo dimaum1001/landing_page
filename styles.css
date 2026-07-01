@@ -5,6 +5,7 @@
     --text: #0f172a;
     --text-muted: #4f5d75;
     --line: rgba(15, 23, 42, 0.12);
+    --brand-navy: #06163b;
     --brand: #0d6efd;
     --brand-strong: #0a58ca;
     --accent: #ff7f32;
@@ -89,7 +90,8 @@ p {
 .brand {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 12px;
+    min-width: 242px;
 }
 
 .brand-text {
@@ -97,14 +99,15 @@ p {
     flex-direction: column;
     gap: 2px;
     line-height: 1.08;
+    min-width: 0;
 }
 
-.brand-dot {
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
-    background: linear-gradient(130deg, var(--brand), var(--mint));
-    box-shadow: 0 0 0 6px rgba(13, 110, 253, 0.16);
+.brand-logo-mark {
+    width: 48px;
+    height: 48px;
+    flex: 0 0 48px;
+    border-radius: 14px;
+    box-shadow: 0 10px 22px rgba(6, 22, 59, 0.18);
 }
 
 .logo {
@@ -198,8 +201,14 @@ p {
     padding-top: 112px;
 }
 
+.hero-copy,
+.hero-media {
+    min-width: 0;
+}
+
 .hero-badge {
     display: inline-block;
+    max-width: 100%;
     margin-bottom: 20px;
     background: rgba(13, 110, 253, 0.1);
     color: var(--brand);
@@ -210,6 +219,7 @@ p {
     font-weight: 700;
     letter-spacing: 0.06em;
     text-transform: uppercase;
+    overflow-wrap: anywhere;
 }
 
 .hero-company {
@@ -225,12 +235,14 @@ p {
 .hero-copy h1 {
     font-size: clamp(2.1rem, 4.4vw, 3.7rem);
     margin-bottom: 18px;
+    overflow-wrap: anywhere;
 }
 
 .hero-copy > p {
     color: var(--text-muted);
     font-size: 1.05rem;
     max-width: 65ch;
+    overflow-wrap: anywhere;
 }
 
 .hero-points {
@@ -245,6 +257,7 @@ p {
     position: relative;
     padding-left: 28px;
     font-weight: 600;
+    overflow-wrap: anywhere;
 }
 
 .hero-points li::before {
@@ -290,6 +303,49 @@ p {
 .hero-media {
     position: relative;
     min-height: 560px;
+}
+
+.hero-brand-card {
+    position: absolute;
+    left: 28px;
+    top: -28px;
+    z-index: 4;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: min(86%, 390px);
+    padding: 14px 16px;
+    border: 1px solid rgba(255, 255, 255, 0.82);
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.91);
+    box-shadow: 0 18px 34px rgba(6, 22, 59, 0.16);
+    backdrop-filter: blur(14px);
+}
+
+.hero-brand-card img {
+    width: 84px;
+    height: 84px;
+    flex: 0 0 84px;
+    border-radius: 22px;
+}
+
+.hero-brand-card strong,
+.hero-brand-card span {
+    display: block;
+}
+
+.hero-brand-card strong {
+    margin-bottom: 4px;
+    color: var(--brand-navy);
+    font-family: 'Sora', sans-serif;
+    font-size: 1.02rem;
+}
+
+.hero-brand-card span {
+    color: var(--text-muted);
+    font-size: 0.86rem;
+    font-weight: 700;
+    line-height: 1.35;
 }
 
 .hero-image-wrap {
@@ -742,6 +798,14 @@ p {
     box-shadow: var(--shadow-lg);
 }
 
+.contact-logo {
+    width: 112px;
+    height: 112px;
+    margin: 0 auto 18px;
+    border-radius: 28px;
+    filter: drop-shadow(0 18px 26px rgba(0, 0, 0, 0.25));
+}
+
 .contact-card h2 {
     font-size: clamp(1.8rem, 3vw, 2.6rem);
     margin-bottom: 14px;
@@ -878,6 +942,12 @@ footer {
         gap: 14px;
     }
 
+    .hero-brand-card {
+        position: static;
+        width: 100%;
+        order: -1;
+    }
+
     .mini-card {
         position: static;
         width: 100%;
@@ -897,6 +967,11 @@ footer {
     .topbar {
         flex-direction: column;
         align-items: center;
+    }
+
+    .brand {
+        justify-content: center;
+        min-width: 0;
     }
 
     .topbar nav {
@@ -922,6 +997,41 @@ footer {
 @media (max-width: 700px) {
     section {
         padding: 74px 6vw;
+    }
+
+    .topbar {
+        padding: 14px 5vw;
+        gap: 14px;
+    }
+
+    .brand {
+        width: 100%;
+        max-width: 340px;
+    }
+
+    .brand-text {
+        flex: 1 1 auto;
+    }
+
+    .logo {
+        font-size: 1rem;
+        letter-spacing: 0.04em;
+    }
+
+    .brand-tagline {
+        max-width: 250px;
+        font-size: 0.6rem;
+        letter-spacing: 0.04em;
+        white-space: normal;
+    }
+
+    .topbar nav {
+        width: 100%;
+        gap: 12px 18px;
+    }
+
+    .topbar nav a {
+        font-size: 0.9rem;
     }
 
     .hero {
@@ -954,5 +1064,27 @@ footer {
         right: 14px;
         bottom: 14px;
         padding: 12px 15px;
+    }
+
+    .brand-logo-mark {
+        width: 44px;
+        height: 44px;
+        flex-basis: 44px;
+    }
+
+    .hero-brand-card {
+        align-items: center;
+        padding: 12px;
+    }
+
+    .hero-brand-card img {
+        width: 68px;
+        height: 68px;
+        flex-basis: 68px;
+    }
+
+    .contact-logo {
+        width: 96px;
+        height: 96px;
     }
 }
