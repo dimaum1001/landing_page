@@ -238,6 +238,14 @@ p {
     overflow-wrap: anywhere;
 }
 
+.highlight-text {
+    background: linear-gradient(120deg, var(--brand), var(--accent));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
 .hero-copy > p {
     color: var(--text-muted);
     font-size: 1.05rem;
@@ -512,6 +520,44 @@ p {
     left: 0;
     color: var(--mint);
     font-weight: 900;
+}
+
+.pain {
+    background: linear-gradient(160deg, rgba(255, 241, 235, 0.85), rgba(255, 248, 241, 0.9));
+}
+
+.pain-card {
+    border-top: 4px solid var(--accent);
+}
+
+.pain-card h3 {
+    color: #9a3412;
+}
+
+.pain-bridge {
+    max-width: 720px;
+    margin: 42px auto 0;
+    text-align: center;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    padding: 26px 28px;
+    box-shadow: var(--shadow-md);
+}
+
+.pain-bridge p {
+    font-size: 1.12rem;
+    margin-bottom: 10px;
+}
+
+.pain-bridge strong {
+    color: var(--brand);
+}
+
+.section-subtitle {
+    margin-top: 14px;
+    color: var(--text-muted);
+    font-size: 1.02rem;
 }
 
 .solution-card.highlight {
